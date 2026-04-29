@@ -1,5 +1,9 @@
 # Flutter Result Celebration Demo
 
+
+https://github.com/user-attachments/assets/6b1aceeb-8694-4dfa-aa7a-0e848b8333dc
+
+
 A production-style Flutter demo that simulates a realistic result flow:
 
 - Idle state (`Check Your Result`)
