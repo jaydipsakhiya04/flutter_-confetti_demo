@@ -75,6 +75,3 @@ dependencies:
 4. Confetti triggers after reveal delay
 5. User can test different confetti styles from on-screen buttons
 
-## License
-
-MIT (or your preferred license).
